@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/txwhoyy/houseplant-resigned-510/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/leaderboard)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/txwhoyy/houseplant-resigned-510/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
 
-One sentence, no epilogue: the plant did not die, it resigned after nine days of holiday photos and zero water, while the cat got a sitter with a key. Running `main.py` writes that exact sentence to `/output/entry.txt`.
+A resignation letter in a single breath: nine days of holiday photos, not one drop of water, and the cat — unlike the plant — got a sitter with a key. Running `main.py` validates the line against the 200-character limit, then writes that exact sentence to `/output/entry.txt`.
 
 Bounty: https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1
 
